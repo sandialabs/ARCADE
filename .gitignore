@@ -5,3 +5,10 @@
 DataBroker/Unix/DataBroker
 DataBroker/Unix/.ninja_log
 DataBroker/Unix/.ninja_deps
+Connectors/Cpp/.ninja_log
+Connectors/Cpp/.ninja_deps
+Connectors/Cpp/up_data.csv
+Connectors/Cpp/pub_data.csv
+Connectors/Cpp/shmem
+Connectors/Cpp/zmq-client
+Connectors/Cpp/zmq-srv

@@ -1,0 +1,20 @@
+cxxflags = -O2 -flto -std=c++17 -Wall -Werror
+ldflags = -lzmq
+
+rule cxx
+    command = c++ -MMD -MF $out.d $cxxflags -c $in -o $out
+    depfile = $out.d
+    deps = gcc
+
+rule ld
+    command = c++ $cxxflags $in -o $out $ldflags
+
+build shmem.o: cxx shmem.cpp | common.hpp
+build zmq-client.o: cxx zmq-client.cpp | common.hpp
+build zmq-srv.o: cxx zmq-srv.cpp | common.hpp
+
+build shmem: ld shmem.o
+build zmq-client: ld zmq-client.o
+build zmq-srv: ld zmq-srv.o
+
+default shmem zmq-client zmq-srv
