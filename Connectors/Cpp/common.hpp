@@ -26,7 +26,7 @@ typedef struct {
     double Value;
     double Time;
 } DATA;
-        
+
 typedef struct {
     int PUB;
     int UP;

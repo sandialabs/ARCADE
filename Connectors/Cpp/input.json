@@ -1,8 +1,8 @@
 {
     "Simulator": [
         {
-            "executableName": "./bin/shmem",
-            "hold_for_dante": "false",
+            "executableName": "./shmem",
+            "hold": "false",
             "co_sim_enable": "true"
         }
     ],
